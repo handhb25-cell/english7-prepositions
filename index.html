@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>English 7 – Prepositions Quiz</title>
+<style>
+:root{--coral:#FFB6A6;--cream:#FFEBD3;--mint:#9BCEC1;--blue:#67A2C5;--ink:#24445a;--muted:#637b89;--white:#fff;--green:#21845f;--red:#c84b4b;--shadow:0 12px 32px #24445a16}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#fff8f0,#eef8f7);font-family:ui-rounded,"Trebuchet MS",Arial,sans-serif;color:var(--ink);font-size:16px;line-height:1.55}
+button,select{font:inherit}button{cursor:pointer;border:0;border-radius:14px;padding:11px 16px;font-weight:800;transition:.18s}button:hover{transform:translateY(-1px);filter:brightness(.98)}button:focus-visible,select:focus-visible{outline:3px solid #24445a55;outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:22px 16px 48px}.hero{background:linear-gradient(110deg,var(--blue),#80b9d2);color:white;border-radius:25px;padding:24px 26px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;font-size:130px;right:30px;top:-35px;opacity:.15}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:900;opacity:.9}.hero h1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:7px 0}.hero p{margin:8px 0 0;max-width:690px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:white;padding:14px;border-radius:18px;margin:18px 0;box-shadow:var(--shadow)}.toolbar label{font-weight:800;font-size:14px}.toolbar select{border:2px solid #d8e9e9;border-radius:12px;padding:10px 34px 10px 12px;background:#fff;color:var(--ink);max-width:100%}
+.btn-blue{background:var(--blue);color:white}.btn-coral{background:var(--coral);color:#633f38}.btn-mint{background:var(--mint);color:#164b43}.btn-light{background:#f1f6f7;color:var(--ink)}.btn-danger{background:#ffe1dc;color:#9a3838}.small{font-size:13px;padding:8px 12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}.stat{background:white;border-radius:15px;padding:12px 14px;box-shadow:var(--shadow)}.stat span{display:block;color:var(--muted);font-size:12px;font-weight:800}.stat strong{font-size:24px}.progress-shell{height:10px;background:#e5eeee;border-radius:99px;overflow:hidden;margin:0 0 18px}.progress{height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--blue));transition:width .25s}
+.quiz{background:white;border-radius:22px;padding:clamp(18px,3vw,30px);box-shadow:var(--shadow)}.qtop{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.tag{display:inline-block;background:var(--cream);color:#74512c;border-radius:99px;padding:5px 11px;font-size:12px;font-weight:900}.qnumber{color:var(--muted);font-weight:800;font-size:13px}.question{font-size:clamp(20px,3vw,26px);font-weight:900;margin:20px 0 18px;line-height:1.4}.blank{color:#277e9f;text-decoration:underline;text-decoration-style:dashed;text-underline-offset:5px}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.option{background:#f5f9fa;border:2px solid #e4eeee;text-align:left;padding:14px 15px;border-radius:15px;color:var(--ink);font-weight:750;display:flex;gap:12px;align-items:flex-start;min-height:58px}.option b{background:#dcecf1;color:#31617a;border-radius:9px;min-width:27px;height:27px;display:grid;place-items:center}.option:hover:not(:disabled){border-color:var(--blue);background:#eff8fc}.option.correct{border-color:#5bb68e;background:#e9f8f0;color:#176443}.option.wrong{border-color:#e28a83;background:#fff0ee;color:#a33d3d}.option:disabled{cursor:default;opacity:1}
+.hint{margin-top:14px;background:#fff8e8;border-left:4px solid #e6bd69;border-radius:10px;padding:12px 14px;color:#70552b}.feedback{margin-top:16px;border-radius:15px;padding:15px 17px}.feedback.good{background:#e9f8f0;border:1px solid #a6ddc0}.feedback.bad{background:#fff0ee;border:1px solid #f0b4ae}.feedback h3{margin:0 0 5px;font-size:18px}.feedback p{margin:5px 0}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}.hidden{display:none!important}.bottom-note{color:var(--muted);font-size:13px;margin:14px 2px}
+.summary{background:white;border-radius:22px;padding:26px;box-shadow:var(--shadow);margin-top:18px}.score-circle{width:125px;height:125px;border-radius:50%;background:var(--cream);display:grid;place-items:center;text-align:center;margin:15px auto;font-weight:900}.score-circle strong{font-size:35px;display:block;line-height:1.1}.summary h2{text-align:center}.summary p{text-align:center}.weak-list{max-width:650px;margin:18px auto}.weak-row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #e8eeee;padding:9px 2px}.footer{text-align:center;color:var(--muted);font-size:12px;margin-top:24px}
+@media(max-width:650px){.wrap{padding:12px 10px 32px}.hero{padding:20px}.toolbar{align-items:stretch}.toolbar label{width:100%}.toolbar select{width:100%;max-width:none}.toolbar button{flex:1}.stats{grid-template-columns:repeat(2,1fr)}.options{grid-template-columns:1fr}.option{min-height:52px}.quiz{padding:18px}.hero:after{right:5px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+ <div class="eyebrow">ENGLISH 7 • ÔN TẬP TƯƠNG TÁC</div>
+ <h1>PREPOSITIONS<br>Giới từ tiếng Anh</h1>
+ <p>Học từng câu – hiểu quy tắc – sửa lỗi ngay. Chọn đáp án A/B/C/D để xem phản hồi và lời giải thích bằng tiếng Việt.</p>
+</header>
+<section class="toolbar" aria-label="Công cụ bài tập">
+ <label for="filter">📚 Nhóm kiến thức</label>
+ <select id="filter">
+  <option value="all">Tất cả nhóm kiến thức</option>
+  <option value="time">Giới từ chỉ thời gian</option>
+  <option value="place">Giới từ chỉ nơi chốn</option>
+  <option value="adj">Tính từ + giới từ</option>
+  <option value="verb">Động từ + giới từ</option>
+  <option value="phrase">Cụm giới từ cố định</option>
+ </select>
+ <button class="btn-mint" id="shuffle">🔀 Xáo trộn câu & đáp án</button>
+ <button class="btn-light" id="reviewTop">↻ Ôn câu sai (<span id="wrongCountTop">0</span>)</button>
+ <button class="btn-danger small" id="reset">Làm mới / Xóa tiến độ</button>
+</section>
+<section class="stats" aria-label="Tiến độ học tập">
+ <div class="stat"><span>📍 TIẾN ĐỘ</span><strong id="statProgress">0/0</strong></div>
+ <div class="stat"><span>✅ ĐÚNG</span><strong id="statCorrect">0</strong></div>
+ <div class="stat"><span>❌ SAI</span><strong id="statWrong">0</strong></div>
+ <div class="stat"><span>⏳ CHƯA LÀM</span><strong id="statTodo">0</strong></div>
+</section>
+<div class="progress-shell"><div class="progress" id="progress"></div></div>
+<main id="quizArea" class="quiz">
+ <div class="qtop"><span class="tag" id="category">Giới từ chỉ thời gian</span><span class="qnumber" id="qnumber">Câu 1</span></div>
+ <div class="question" id="question"></div>
+ <div class="options" id="options"></div>
+ <div id="hint" class="hint hidden"></div>
+ <div id="feedback" class="feedback hidden" aria-live="polite"></div>
+ <div class="actions">
+  <button class="btn-light small" id="hintBtn">💡 Xem gợi ý</button>
+  <button class="btn-blue" id="nextBtn" disabled>Câu tiếp theo →</button>
+  <button class="btn-light small" id="prevBtn">← Câu trước</button>
+ </div>
+ <p class="bottom-note" id="modeNote">Mẹo: Đọc kỹ từ chỉ thời gian/nơi chốn và để ý cụm từ đi cùng nhau.</p>
+</main>
+<section id="summary" class="summary hidden">
+ <h2>🎉 Hoàn thành lượt ôn tập!</h2>
+ <div class="score-circle"><div><strong id="scorePercent">0%</strong><span>TỶ LỆ ĐÚNG</span></div></div>
+ <p id="scoreText"></p>
+ <div class="weak-list" id="weakList"></div>
+ <div class="actions" style="justify-content:center">
+  <button class="btn-mint" id="reviewWrong">Làm lại riêng các câu đã sai</button>
+  <button class="btn-blue" id="restartAll">Làm lại toàn bộ</button>
+ </div>
+</section>
+<div class="footer">Bộ đề ôn tập dựa trên đề cương được cung cấp • Tiến độ lưu trên trình duyệt bằng localStorage</div>
+</div>
+<script>
+const BANK = [
+{ id:1,g:"time",q:"My birthday is ___ May.",a:["in","on","at","by"],c:0,h:"Tên tháng thường đi với giới từ nào?",e:"Dùng <b>in</b> với tháng, năm, mùa và khoảng thời gian dài: <i>in May, in 2026, in summer</i>. Dùng <i>on</i> với ngày cụ thể và <i>at</i> với giờ."},
+{ id:2,g:"time",q:"Our English lesson starts ___ 7:30 a.m.",a:["in","on","at","for"],c:2,h:"7:30 a.m. là một thời điểm/giờ giấc cụ thể.",e:"Dùng <b>at</b> trước giờ cụ thể: <i>at 7 a.m., at 9:15</i>. Ghi nhớ: <i>in</i> + tháng/năm; <i>on</i> + thứ/ngày; <i>at</i> + giờ."},
+{ id:3,g:"time",q:"We have a PE class ___ Monday.",a:["at","in","on","from"],c:2,h:"Monday là một ngày trong tuần.",e:"Dùng <b>on</b> với thứ trong tuần và ngày cụ thể: <i>on Monday, on May 15th</i>. Không dùng <i>in Monday</i>."},
+{ id:4,g:"time",q:"My grandparents usually watch TV ___ the evening.",a:["at","in","on","to"],c:1,h:"Cụm chỉ buổi trong ngày thường dùng in.",e:"Dùng <b>in</b> với các buổi: <i>in the morning, in the afternoon, in the evening</i>. Ngoại lệ quen thuộc: <i>at night</i>."},
+{ id:5,g:"time",q:"The school bus arrives ___ noon.",a:["in","on","at","during"],c:2,h:"Noon (buổi trưa) là mốc thời điểm.",e:"Dùng <b>at</b> với mốc thời điểm như <i>at noon, at midnight, at night</i>."},
+{ id:6,g:"time",q:"We often visit our cousins ___ weekends.",a:["in","on","at","for"],c:1,h:"Trong đề cương, weekends đi với on.",e:"Dùng <b>on</b> trong cụm <i>on weekends</i> (vào những ngày cuối tuần)."},
+{ id:7,g:"time",q:"The fireworks begin ___ midnight on New Year's Eve.",a:["in","at","on","by"],c:1,h:"Midnight là một mốc giờ đặc biệt.",e:"Dùng <b>at</b> với <i>midnight</i>: <i>at midnight</i>. Với ngày lễ có từ Day, thường dùng <i>on</i>: <i>on Christmas Day</i>."},
+{ id:8,g:"time",q:"Our family moved here ___ 2022.",a:["at","on","in","from"],c:2,h:"2022 là một năm.",e:"Dùng <b>in</b> trước năm: <i>in 2022, in 1999</i>."},
+{ id:9,g:"time",q:"The meeting is ___ Christmas Day.",a:["at","in","on","by"],c:2,h:"Christmas Day là một ngày lễ cụ thể có từ Day.",e:"Dùng <b>on</b> với ngày lễ có từ <i>Day</i>: <i>on Christmas Day</i>. Nhưng nói chung dịp lễ có thể dùng <i>at Christmas</i>."},
+{ id:10,g:"time",q:"Please be here ___ time. The test starts at eight.",a:["in","on","at","by"],c:1,h:"Ý câu là đến đúng giờ, không bị trễ.",e:"Cụm cố định <b>on time</b> nghĩa là đúng giờ. Phân biệt <i>in time</i> = kịp lúc, trước khi quá muộn."},
+{ id:11,g:"place",q:"The keys are ___ the table.",a:["in","on","at","under of"],c:1,h:"Chìa khóa đang tiếp xúc với bề mặt chiếc bàn.",e:"Dùng <b>on</b> khi vật nằm trên bề mặt: <i>on the table, on the wall</i>."},
+{ id:12,g:"place",q:"My aunt lives ___ Ha Noi.",a:["at","on","in","to"],c:2,h:"Tên thành phố thường được xem là một không gian rộng.",e:"Dùng <b>in</b> với thành phố, quốc gia và khu vực: <i>in Ha Noi, in Viet Nam, in the south</i>."},
+{ id:13,g:"place",q:"The students are ___ the classroom.",a:["in","on","at","by"],c:0,h:"Các bạn đang ở bên trong một không gian khép kín.",e:"Dùng <b>in</b> khi ở bên trong không gian khép kín: <i>in a room, in a box, in the classroom</i>."},
+{ id:14,g:"place",q:"There are many people ___ the bus.",a:["in","at","on","under"],c:2,h:"Với xe buýt/tàu/máy bay, dùng cách nói quy ước.",e:"Dùng <b>on</b> với phương tiện công cộng hoặc phương tiện lớn: <i>on the bus, on the train, on the plane</i>."},
+{ id:15,g:"place",q:"My brother goes to school ___ foot.",a:["by","in","on","at"],c:2,h:"Đây là cụm cố định nói đi bộ.",e:"Cụm đúng là <b>on foot</b> (đi bộ). Không nói <i>by foot</i> trong cấu trúc này."},
+{ id:16,g:"place",q:"Let's meet ___ the bus stop.",a:["in","on","at","to"],c:2,h:"Bus stop là một địa điểm cụ thể.",e:"Dùng <b>at</b> với một địa điểm/mốc cụ thể: <i>at the bus stop, at the airport, at school</i>."},
+{ id:17,g:"place",q:"The children are playing ___ the park.",a:["in","at","on","to"],c:0,h:"Nói các em đang ở trong khu vực công viên.",e:"Dùng <b>in</b> khi nhấn mạnh ở bên trong một khu vực: <i>in the park, in the garden</i>. <i>At the park</i> cũng có thể dùng khi chỉ địa điểm nói chung."},
+{ id:18,g:"place",q:"Our classroom is ___ the second floor.",a:["in","at","on","by"],c:2,h:"Tầng lầu đi với giới từ nào?",e:"Dùng <b>on</b> với tầng của tòa nhà: <i>on the second floor</i>."},
+{ id:19,g:"place",q:"Lan is waiting ___ 25 Le Loi Street.",a:["in","on","at","into"],c:2,h:"Địa chỉ có số nhà/đường cụ thể.",e:"Dùng <b>at</b> với địa chỉ cụ thể: <i>at 25 Le Loi Street</i>. Dùng <i>in</i> với tên thành phố/quốc gia."},
+{ id:20,g:"place",q:"My father is ___ the car. He is driving us home.",a:["on","in","at","by"],c:1,h:"Car/taxi thường dùng in.",e:"Dùng <b>in</b> với ô tô/taxi: <i>in the car, in a taxi</i>. Dùng <i>on</i> với bus/train/plane và <i>on a bike</i>."},
+{ id:21,g:"adj",q:"Mia is afraid ___ big dogs.",a:["at","of","with","for"],c:1,h:"Hãy nhớ cụm tính từ + giới từ: afraid ...",e:"Cụm cố định <b>afraid of</b> = sợ. Sau tính từ này dùng <i>of</i>: <i>afraid of dogs</i>."},
+{ id:22,g:"adj",q:"I am interested ___ learning English.",a:["on","at","in","for"],c:2,h:"Cụm này thường gặp trước danh động từ V-ing.",e:"Dùng <b>interested in</b> = hứng thú với. Sau giới từ <i>in</i>, động từ chuyển thành V-ing: <i>interested in learning</i>."},
+{ id:23,g:"adj",q:"Our teacher is proud ___ her students.",a:["of","for","with","at"],c:0,h:"Tự hào về ai/cái gì: proud ...",e:"Cụm đúng là <b>proud of</b> = tự hào về. Ví dụ: <i>She is proud of her team.</i>"},
+{ id:24,g:"adj",q:"This soup is full ___ vegetables.",a:["with","at","of","in"],c:2,h:"Full ... nghĩa là đầy, chứa nhiều.",e:"Dùng <b>full of</b> = đầy, chứa đầy: <i>a glass full of water</i>."},
+{ id:25,g:"adj",q:"Tom is good ___ playing chess.",a:["in","on","at","for"],c:2,h:"Good ... thường đi với một kỹ năng/hoạt động.",e:"Dùng <b>good at</b> = giỏi về. Khi theo sau là động từ, dùng V-ing: <i>good at playing</i>."},
+{ id:26,g:"adj",q:"My sister is responsible ___ feeding the cat.",a:["to","for","of","with"],c:1,h:"Responsible ... = chịu trách nhiệm về.",e:"Cụm đúng là <b>responsible for</b>. Sau <i>for</i> có thể là danh từ hoặc V-ing: <i>responsible for feeding</i>."},
+{ id:27,g:"adj",q:"We were surprised ___ the good news.",a:["of","with","at","to"],c:2,h:"Surprised ... the news là cụm thường dùng.",e:"Dùng <b>surprised at</b> (hoặc <i>surprised by</i>) để nói ngạc nhiên về điều gì. Trong các lựa chọn, <i>at</i> là đáp án phù hợp."},
+{ id:28,g:"adj",q:"The classroom is crowded ___ students.",a:["of","with","for","at"],c:1,h:"Crowded ... nghĩa là đông người.",e:"Cụm cố định <b>crowded with</b> = đông đúc, đầy người/vật."},
+{ id:29,g:"adj",q:"Are you familiar ___ this story?",a:["to","of","with","for"],c:2,h:"Familiar ... = quen thuộc với.",e:"Dùng <b>familiar with</b> = quen thuộc với/biết rõ. Ví dụ: <i>I'm familiar with this book.</i>"},
+{ id:30,g:"adj",q:"This exercise is similar ___ the one we did yesterday.",a:["with","to","for","from"],c:1,h:"Similar ... = tương tự.",e:"Cụm chuẩn là <b>similar to</b> = tương tự với. Không dùng <i>similar with</i> trong cấu trúc này."},
+{ id:31,g:"verb",q:"Our trip depends ___ the weather.",a:["of","at","on","for"],c:2,h:"Động từ depend thường kết hợp với giới từ nào?",e:"Cụm động từ <b>depend on</b> = phụ thuộc vào. Học cả cụm để tránh dịch từng từ."},
+{ id:32,g:"verb",q:"Please listen ___ your teacher carefully.",a:["to","at","for","with"],c:0,h:"Listen ... someone: lắng nghe ai.",e:"Dùng <b>listen to</b> = lắng nghe. Phân biệt <i>hear</i> (nghe thấy) thường không cần giới từ."},
+{ id:33,g:"verb",q:"I'm looking forward to ___ you.",a:["see","seeing","saw","seen"],c:1,h:"Trong cụm này, 'to' là giới từ, không phải dấu hiệu nguyên mẫu.",e:"Sau giới từ dùng danh từ hoặc V-ing. Trong <b>look forward to</b>, chữ <i>to</i> là giới từ nên dùng <b>seeing</b>, không dùng <i>see</i>."},
+{ id:34,g:"verb",q:"They are looking ___ their lost dog.",a:["at","for","on","to"],c:1,h:"Looking ... = tìm kiếm.",e:"Dùng <b>look for</b> = tìm kiếm. Phân biệt <i>look at</i> = nhìn vào."},
+{ id:35,g:"verb",q:"You should apologize ___ your friend for being late.",a:["for","to","with","at"],c:1,h:"Apologize to somebody for something.",e:"Cấu trúc: <b>apologize to somebody for something</b> = xin lỗi ai vì việc gì. <i>To</i> chỉ người nhận lời xin lỗi."},
+{ id:36,g:"verb",q:"She is good at ___ photos.",a:["take","taking","takes","took"],c:1,h:"Sau giới từ at, động từ phải ở dạng nào?",e:"Sau mọi giới từ, nếu dùng động từ thì dùng danh động từ <b>V-ing</b>: <i>good at taking photos</i>."},
+{ id:37,g:"verb",q:"We participated ___ the school sports day.",a:["at","on","in","for"],c:2,h:"Participate ... = tham gia.",e:"Dùng <b>participate in</b> = tham gia vào một hoạt động/sự kiện."},
+{ id:38,g:"verb",q:"Please stop him ___ making the same mistake.",a:["to","of","from","with"],c:2,h:"Cấu trúc prevent/stop somebody ... V-ing.",e:"Cấu trúc <b>stop somebody from + V-ing</b> = ngăn ai làm gì. Sau <i>from</i> dùng V-ing."},
+{ id:39,g:"phrase",q:"We bought the tickets ___ advance.",a:["on","at","in","by"],c:2,h:"Cụm cố định có nghĩa là mua/đặt trước.",e:"Cụm cố định <b>in advance</b> = trước, заранее. Ví dụ: <i>book tickets in advance</i>."},
+{ id:40,g:"phrase",q:"The new shoes are ___ sale this week.",a:["in","at","on","by"],c:2,h:"Đang được giảm giá: ... sale.",e:"Dùng <b>on sale</b> = đang được bán/giảm giá. Đừng nhầm với <i>for sale</i> = được rao bán."},
+{ id:41,g:"phrase",q:"I broke the glass ___ accident.",a:["by","on","in","at"],c:0,h:"Làm điều gì đó không cố ý.",e:"Cụm <b>by accident</b> = tình cờ/vô ý. Trái nghĩa với <i>on purpose</i> = cố ý."},
+{ id:42,g:"phrase",q:"The computer is ___ of order, so I can't use it.",a:["out","in","at","by"],c:0,h:"Cụm bắt đầu bằng out of, nghĩa là bị hỏng.",e:"Cụm <b>out of order</b> = bị hỏng/không hoạt động. Đây là cụm giới từ cố định cần ghi nhớ."},
+{ id:43,g:"phrase",q:"There are ___ least twenty students in the room.",a:["on","in","at","by"],c:2,h:"Cụm diễn tả số lượng tối thiểu.",e:"Dùng <b>at least</b> = ít nhất. Cụm trái nghĩa gần nhất về ý là <i>at most</i> = nhiều nhất."},
+{ id:44,g:"phrase",q:"I know the poem ___ heart.",a:["by","with","at","in"],c:0,h:"Học thuộc lòng: ... heart.",e:"Cụm cố định <b>by heart</b> = thuộc lòng. Ví dụ: <i>learn a poem by heart</i>."},
+{ id:45,g:"phrase",q:"He finished his homework ___ a hurry.",a:["on","at","in","by"],c:2,h:"Làm việc gì đó một cách vội vàng.",e:"Dùng <b>in a hurry</b> = vội vàng. Ví dụ: <i>She left in a hurry.</i>"},
+{ id:46,g:"phrase",q:"My mother is ___ duty at the hospital today.",a:["in","on","at","by"],c:1,h:"Đang làm nhiệm vụ/đang trực.",e:"Cụm đúng là <b>on duty</b> = đang trực/đang làm nhiệm vụ. Trái nghĩa: <i>off duty</i> = hết ca."},
+{ id:47,g:"phrase",q:"I go to the library ___ purpose to study quietly.",a:["in","at","on","by"],c:2,h:"Trái nghĩa với by accident.",e:"Dùng <b>on purpose</b> = cố ý, có chủ đích. Phân biệt <i>by accident</i> = vô tình."},
+{ id:48,g:"phrase",q:"We have ___ common: we both love music.",a:["at","in","on","by"],c:1,h:"Có điểm chung: ... common.",e:"Cụm <b>in common</b> = có điểm chung. Ví dụ: <i>They have a lot in common.</i>"},
+{ id:49,g:"phrase",q:"The shop is ___ of stock, so we'll come back tomorrow.",a:["out","in","at","on"],c:0,h:"Hết hàng: ... of stock.",e:"Cụm <b>out of stock</b> = hết hàng. Cấu trúc <i>out of + noun</i> xuất hiện trong nhiều cụm cố định."},
+{ id:50,g:"phrase",q:"She knows the answer ___ fact, but she's shy to speak.",a:["on","at","in","by"],c:2,h:"Cụm diễn tả thực tế là/thực ra.",e:"Dùng <b>in fact</b> = thực tế là/thật ra. Cụm này thường dùng để bổ sung hoặc làm rõ thông tin."}
+];
+const GROUPS={time:"Giới từ chỉ thời gian",place:"Giới từ chỉ nơi chốn",adj:"Tính từ + giới từ",verb:"Động từ + giới từ",phrase:"Cụm giới từ cố định"};
+const KEY="english7_prepositions_v1";
+let saved;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){saved=null}
+if(saved?.choices){BANK.forEach(q=>{if(saved.choices[q.id]){q.a=saved.choices[q.id].a;q.c=saved.choices[q.id].c}})}
+let answers=saved?.answers||{}, wrongSet=new Set(saved?.wrong||[]), order=saved?.order||BANK.map(x=>x.id), filter=saved?.filter||"all", reviewMode=false, reviewIds=[], current=0, shuffled=saved?.shuffled||false;
+const $=id=>document.getElementById(id);
+function persist(){try{localStorage.setItem(KEY,JSON.stringify({answers,wrong:[...wrongSet],order,filter,shuffled,choices:Object.fromEntries(BANK.map(q=>[q.id,{a:q.a,c:q.c}]))}))}catch(e){}}
+function getList(){let ids=order.filter(id=>{let q=BANK.find(x=>x.id===id);return q&&(filter==="all"||q.g===filter)});if(reviewMode)ids=ids.filter(id=>reviewIds.includes(id));return ids}
+function currentList(){return getList()}
+function counts(){let ids=currentList(),done=ids.filter(id=>answers[id]!==undefined);return {total:ids.length,done:done.length,correct:done.filter(id=>answers[id]===BANK.find(q=>q.id===id).c).length,wrong:done.filter(id=>answers[id]!==BANK.find(q=>q.id===id).c).length}}
+function updateStats(){let c=counts();$("statProgress").textContent=`${c.done}/${c.total}`;$("statCorrect").textContent=c.correct;$("statWrong").textContent=c.wrong;$("statTodo").textContent=c.total-c.done;$("progress").style.width=(c.total?c.done/c.total*100:0)+"%";$("wrongCountTop").textContent=wrongSet.size}
+function render(){
+ let ids=currentList();updateStats();
+ if(!ids.length){$("quizArea").classList.add("hidden");$("summary").classList.remove("hidden");$("scorePercent").textContent="—";$("scoreText").textContent="Không có câu hỏi trong lựa chọn hiện tại. Hãy đổi nhóm kiến thức hoặc làm bài chính trước nhé!";$("weakList").innerHTML="";return}
+ current=Math.max(0,Math.min(current,ids.length-1));let q=BANK.find(x=>x.id===ids[current]),ans=answers[q.id];
+ $("quizArea").classList.remove("hidden");$("summary").classList.add("hidden");$("category").textContent=GROUPS[q.g];$("qnumber").textContent=`Câu ${current+1}/${ids.length}`;$("question").innerHTML=q.q.replace("___",'<span class="blank">______</span>');
+ $("options").innerHTML="";
+ q.a.forEach((v,i)=>{let b=document.createElement("button");b.className="option";b.innerHTML=`<b>${"ABCD"[i]}</b><span>${v}</span>`;if(ans!==undefined){b.disabled=true;if(i===q.c)b.classList.add("correct");if(i===ans&&ans!==q.c)b.classList.add("wrong")}b.addEventListener("click",()=>choose(q,i));$("options").appendChild(b)});
+ $("hint").classList.add("hidden");$("hint").textContent="💡 "+q.h;$("hintBtn").disabled=ans!==undefined;$("hintBtn").classList.toggle("hidden",ans!==undefined);
+ $("feedback").classList.toggle("hidden",ans===undefined);
+ if(ans!==undefined){let good=ans===q.c;$("feedback").className="feedback "+(good?"good":"bad");$("feedback").innerHTML=`<h3>${good?"✅ Chính xác!":"❌ Chưa đúng rồi!"}</h3><p><b>Đáp án đúng: ${"ABCD"[q.c]}. ${q.a[q.c]}</b></p><p>${q.e}</p>`} 
+ $("nextBtn").disabled=ans===undefined;$("nextBtn").textContent=current===ids.length-1?"Xem tổng kết →":"Câu tiếp theo →";$("prevBtn").disabled=current===0;
+ $("modeNote").textContent=reviewMode?"Chế độ ôn câu sai: khi trả lời đúng, câu đó sẽ được gỡ khỏi danh sách cần ôn.":"Mẹo: Đọc kỹ từ chỉ thời gian/nơi chốn và để ý cụm từ đi cùng nhau.";
+}
+function choose(q,i){if(answers[q.id]!==undefined)return;answers[q.id]=i;if(i!==q.c)wrongSet.add(q.id);else if(reviewMode)wrongSet.delete(q.id);persist();render()}
+$("hintBtn").onclick=()=>{$("hint").classList.remove("hidden")};
+$("nextBtn").onclick=()=>{let ids=currentList();if(current<ids.length-1){current++;render()}else showSummary()};
+$("prevBtn").onclick=()=>{current--;render()};
+function showSummary(){let ids=currentList(),done=ids.filter(id=>answers[id]!==undefined),correct=done.filter(id=>answers[id]===BANK.find(q=>q.id===id).c).length,pct=done.length?Math.round(correct/done.length*100):0;$("quizArea").classList.add("hidden");$("summary").classList.remove("hidden");$("scorePercent").textContent=pct+"%";$("scoreText").textContent=`Bạn trả lời đúng ${correct}/${done.length} câu trong lượt này. ${pct>=85?"Xuất sắc!":pct>=65?"Khá tốt! Hãy xem lại các câu sai nhé.":"Cố gắng thêm nhé! Ôn quy tắc rồi thử lại."}`;
+ let stats={};done.forEach(id=>{let q=BANK.find(x=>x.id===id);if(answers[id]!==q.c)stats[q.g]=(stats[q.g]||0)+1});let rows=Object.entries(stats).sort((a,b)=>b[1]-a[1]);$("weakList").innerHTML="<h3>📊 Nhóm kiến thức cần ôn thêm</h3>"+(rows.length?rows.map(([g,n])=>`<div class="weak-row"><span>${GROUPS[g]}</span><b>${n} câu sai</b></div>`).join(""):"<p>Không có câu sai trong lượt này. Tuyệt vời!</p>");$("reviewWrong").textContent=`Làm lại riêng các câu đã sai (${wrongSet.size})`;$("reviewWrong").disabled=wrongSet.size===0}
+$("filter").value=filter;$("filter").onchange=e=>{filter=e.target.value;reviewMode=false;current=0;persist();render()};
+$("shuffle").onclick=()=>{let ids=BANK.map(q=>q.id);for(let i=ids.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}BANK.forEach(q=>{for(let i=q.a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[q.a[i],q.a[j]]=[q.a[j],q.a[i]];if(i===q.c)q.c=j;else if(j===q.c)q.c=i}});order=ids;shuffled=true;answers={};wrongSet.clear();reviewMode=false;current=0;persist();render()};
+function startReview(){if(!wrongSet.size)return;reviewMode=true;reviewIds=[...wrongSet];reviewIds.forEach(id=>{delete answers[id]});current=0;persist();render()}
+$("reviewTop").onclick=startReview;$("reviewWrong").onclick=startReview;
+$("restartAll").onclick=()=>{answers={};wrongSet.clear();reviewMode=false;current=0;persist();render()};
+$("reset").onclick=()=>{if(confirm("Xóa toàn bộ tiến độ và danh sách câu sai đã lưu trên trình duyệt?")){localStorage.removeItem(KEY);answers={};wrongSet.clear();order=BANK.map(q=>q.id);filter="all";$("filter").value="all";reviewMode=false;current=0;location.reload()}};
+render();
+</script>
+</body>
+</html>
